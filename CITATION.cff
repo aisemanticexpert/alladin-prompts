@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below."
+title: "Aladdin Prompts: The Lamp Library"
+authors:
+  - family-names: Gupta
+    given-names: Rajesh Kumar
+version: 2.0.0
+date-released: 2026-12-13
+url: "https://github.com/aisemanticexpert/alladin-prompts"
+references:
+  - type: book
+    title: "The Prompt Architect's Lamp: From First Question to Production AI"
+    authors:
+      - family-names: Gupta
+        given-names: Rajesh Kumar
+    edition: "2"
+    year: 2026
