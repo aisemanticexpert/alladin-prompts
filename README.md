@@ -118,6 +118,6 @@ Model tuning reflects vendor documentation reviewed on 12–13 December 2026. Na
 
 A prompt is an interface contract, not permission to access data or take an action. Health, legal, financial and security cards keep a professional-review boundary.
 
-## Citation
+## License and citation
 
-See [CITATION.cff](CITATION.cff).
+Released under the [MIT License](LICENSE). To cite the library, see [CITATION.cff](CITATION.cff).
