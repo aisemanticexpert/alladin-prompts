@@ -2,7 +2,7 @@
 
 **A practical companion to _The Prompt Architect’s Lamp: From First Question to Production AI_** by Rajesh Kumar Gupta.
 
-This repository contains **150 original prompt cards in 30 categories**. Each card has a reusable prompt, a sample input, an observable pass condition, and a failure signal. The book explains the underlying method, from first questions to retrieval, evaluation, tools, multimodal work, and production systems.
+This repository contains **150 original prompt cards in 30 categories**. Each card has a reusable prompt, a sample input, an observable pass condition, and a failure signal. Every prompt box carries the Aladdin lamp and a link back to this repository. The library now opens each category with a distinct worked example. The book explains the underlying method, from first questions to retrieval, evaluation, tools, multimodal work, and production systems.
 
 ## Start here
 
@@ -45,6 +45,10 @@ A prompt is an interface contract, not permission to access data or execute an a
 - Prompt engineer career
 - Knowledge graph engineering
 - Publishing and creative production
+
+## Worked category studies
+
+[Thirty step-by-step studies](docs/category-studios.md) introduce the library categories with a question, source context, prompt, expected result, and fulfillment check.
 
 ## Offline examples
 

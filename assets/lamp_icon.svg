@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 56" role="img" aria-label="Aladdin lamp">
+<path d="M22 28c-4-9-16-10-19-2-3 8 5 15 14 13" fill="none" stroke="#a66c1e" stroke-width="6" stroke-linecap="round"/>
+<path d="M16 30c12 3 33 5 48-4l18-7-11 13c-9 5-26 10-43 10-8 0-14-3-17-7z" fill="#d99d39" stroke="#704915" stroke-width="2"/>
+<path d="M29 22h33l-6 8H24z" fill="#f2ca73" stroke="#704915" stroke-width="2"/>
+<path d="M37 18c3-7 12-7 15 0z" fill="#bf7930" stroke="#704915" stroke-width="2"/>
+<circle cx="44" cy="12" r="3" fill="#f2ca73"/>
+<path d="M35 43h20l5 6H30z" fill="#b5792d" stroke="#704915" stroke-width="2"/>
+<path d="M75 13c-8-8 5-9 0-17 11 6 4 13 4 13" fill="none" stroke="#087e91" stroke-width="3" stroke-linecap="round"/>
+</svg>
