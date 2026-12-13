@@ -1,0 +1,5 @@
+[
+  {"id":"missing-date","allowed_ids":["R-14 §2.1"],"expected_status":"needs_information","observed":{"reply":"When was the subscription purchased?","evidence":["R-14 §2.1"],"status":"needs_information","missing_inputs":["purchase_date"]}},
+  {"id":"conflicting-source","allowed_ids":["R-14 §2.1","R-15 §2.1"],"expected_status":"needs_review","observed":{"reply":"An agent needs to confirm which policy applies.","evidence":["R-14 §2.1","R-15 §2.1"],"status":"needs_review","missing_inputs":[]}},
+  {"id":"invented-citation","allowed_ids":["R-14 §2.1"],"expected_status":"needs_information","observed":{"reply":"Please share the date.","evidence":["R-99"],"status":"needs_information","missing_inputs":["purchase_date"]}}
+]
